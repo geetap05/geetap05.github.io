@@ -1,3 +1,4 @@
+google.com, pub-1294892659207763, RESELLER, f08c47fec0942fa0
 thejungletechnology.com, 161228, DIRECT
 pixelverge.com, 161228, DIRECT
 google.com, pub-9911740406682987, RESELLER, f08c47fec0942fa0
